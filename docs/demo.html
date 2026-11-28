@@ -25,6 +25,12 @@ ul{margin:6px 0 0;padding-left:18px;font-size:13px}li{margin:2px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips button{font:inherit;font-size:13px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 11px;cursor:pointer}
 .chips button:hover{border-color:var(--accent)}
+/* Schnell ausprobieren: oben, gut sichtbar (Hauke 28.11.2026) */
+.quick{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;background:var(--card);border:2px solid var(--accent);border-radius:12px;padding:12px 14px;margin:0 0 12px}
+.quick h2{margin:0;font-size:15px;font-weight:700;color:var(--accent);text-transform:none;letter-spacing:0}
+.quick .chips{gap:8px}
+.quick .chips button{font-size:15px;font-weight:600;background:var(--accent);color:#fff;border-color:var(--accent);padding:8px 16px}
+.quick .chips button:hover,.quick .chips button:focus-visible{filter:brightness(1.12);outline:2px solid var(--ink);outline-offset:2px}
 #key .name{font-weight:600}#key .fn{color:var(--accent);font-weight:600}
 .hint{color:var(--muted);font-size:12.5px;margin:6px 0 0}
 </style>
@@ -32,12 +38,12 @@ ul{margin:6px 0 0;padding-left:18px;font-size:13px}li{margin:2px 0}
 <body>
 <h1>Bedienung ausprobieren</h1>
 <p class="lead">Übungsmodell mit Beispielwerten: Taste anklicken, um zu sehen, was sie tut. Regler: Mausrad drehen, Klick = drücken. Das echte Gerät zeigt das Dashboard live.</p>
+<section class="quick" aria-label="Schnell ausprobieren"><h2>Schnell ausprobieren</h2><div class="chips" id="chips"></div></section>
 <div class="wrap">
   <div class="xt"><svg id="xt" viewBox="370 180 1630 1180" role="img" aria-label="X-Touch"></svg></div>
   <div class="side">
     <section class="card" id="key"><h2>Taste</h2><p class="hint">Taste in der Zeichnung anklicken.</p></section>
     <section class="card" id="now"></section>
-    <section class="card"><h2>Schnell ausprobieren</h2><div class="chips" id="chips"></div></section>
   </div>
 </div>
 <script src="xtouch-draw.js"></script>

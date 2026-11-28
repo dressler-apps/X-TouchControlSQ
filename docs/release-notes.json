@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.14.2",
+  "date": "2026-11-28",
+  "de": {
+   "title": "Bedienung ausprobieren: Schnellwahl oben",
+   "items": [
+    "„Schnell ausprobieren“ steht jetzt groß oben über der X-Touch-Zeichnung statt klein in der rechten Spalte."
+   ]
+  },
+  "en": {
+   "title": "Try the controls: quick picks at the top",
+   "items": [
+    "“Quick try” now sits prominently above the X-Touch drawing instead of small in the right column."
+   ]
+  }
+ },
+ {
   "version": "0.14.1",
   "date": "2026-11-28",
   "de": {
