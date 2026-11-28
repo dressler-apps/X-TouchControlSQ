@@ -1,5 +1,23 @@
 [
  {
+  "version": "0.14.1",
+  "date": "2026-11-28",
+  "de": {
+   "title": "Fader folgen dem Pult auch ohne MIDI",
+   "items": [
+    "Gekoppelte Kanäle (Ganging, z. B. L/R): bewegt man einen Fader am X-Touch, fährt der Partner jetzt wieder mit.",
+    "Allgemein: Fader, Mute und Pan folgen Änderungen am Pult und in MixPad auch dann, wenn MIDI ausgeschaltet oder vom Stream-Deck-Plugin belegt ist."
+   ]
+  },
+  "en": {
+   "title": "Faders follow the console without MIDI",
+   "items": [
+    "Ganged channels (e.g. L/R): moving one fader on the X-Touch now moves its partner again.",
+    "In general: faders, mute and pan follow changes on the console and in MixPad even when MIDI is off or used by the Stream Deck plugin."
+   ]
+  }
+ },
+ {
   "version": "0.14.0",
   "date": "2026-11-28",
   "de": {
