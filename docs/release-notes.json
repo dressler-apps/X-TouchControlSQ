@@ -1,5 +1,29 @@
 [
  {
+  "version": "0.14.0",
+  "date": "2026-11-28",
+  "de": {
+   "title": "Steuerung über das Netzwerk (TCP) statt MIDI",
+   "items": [
+    "Fader, Mute, Pan, Sends, DCAs, Mute-Gruppen, SoftKeys und Szenen laufen jetzt über das Netzwerkprotokoll des Pults (TCP). Die einzige MIDI-Verbindung des SQ bleibt frei – z. B. für das Stream-Deck-Plugin.",
+    "MIDI bleibt als Rückfall: Ist TCP nicht verbunden oder die Pult-Firmware nicht geprüft, nimmt die App MIDI. Das steht dann oben als „Steuerung: MIDI-Rückfall“ (gelb), im Status mit Grund, und auf dem X-Touch erscheint kurz „MIDI“.",
+    "Pegel und Mute-Zustände kommen direkt aus dem Pult-Zustand, Änderungen am Pult oder in MixPad erscheinen sofort.",
+    "Pan hat über TCP 74 Stufen (wie am Pult).",
+    "SoftKey-Belegung wird jetzt richtig gelesen (Mute-Gruppen- und DCA-Namen stimmen)."
+   ]
+  },
+  "en": {
+   "title": "Control over the network (TCP) instead of MIDI",
+   "items": [
+    "Faders, mute, pan, sends, DCAs, mute groups, SoftKeys and scenes now use the console's network protocol (TCP). The SQ's single MIDI connection stays free – e.g. for the Stream Deck plugin.",
+    "MIDI remains as a fallback: if TCP is not connected or the console firmware is not verified, the app uses MIDI. This shows at the top as “Control: MIDI fallback” (yellow), in the status with the reason, and briefly as “MIDI” on the X-Touch.",
+    "Levels and mute states come straight from the console state; changes on the console or in MixPad appear immediately.",
+    "Pan has 74 steps over TCP (as on the console).",
+    "SoftKey assignments are now read correctly (mute group and DCA names match)."
+   ]
+  }
+ },
+ {
   "version": "0.13.1",
   "date": "2026-11-26",
   "de": {
