@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.14.3",
+  "date": "2026-11-28",
+  "de": {
+   "title": "Lizenzhinweise",
+   "items": [
+    "Die Lizenzen der enthaltenen Open-Source-Bestandteile (MIDI-Bibliothek, RtMidi u. a.) liegen jetzt bei: in der Hilfe unter „Lizenzen“ und als Datei THIRD-PARTY-LICENSES.txt neben dem Programm."
+   ]
+  },
+  "en": {
+   "title": "License notices",
+   "items": [
+    "The licenses of the included open-source components (MIDI library, RtMidi and others) now ship with the app: in Help under “Licenses” and as THIRD-PARTY-LICENSES.txt next to the program."
+   ]
+  }
+ },
+ {
   "version": "0.14.2",
   "date": "2026-11-28",
   "de": {

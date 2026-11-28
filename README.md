@@ -49,3 +49,9 @@ Please open an **[issue](https://github.com/dressler-apps/X-TouchControlSQ/issue
 
 ---
 *Behringer, X-Touch, Allen & Heath and SQ are trademarks of their respective owners. This project is not affiliated with or endorsed by them.*
+
+## Lizenzen / Licenses
+
+Die App enthält Open-Source-Bestandteile (u. a. MIT). Ihre Lizenztexte: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) – auch in der App unter Hilfe → Lizenzen.
+
+The app contains open-source components (MIT and others). Their license texts: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) – also in the app under Help → Licenses.
