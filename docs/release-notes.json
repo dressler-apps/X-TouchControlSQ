@@ -1,5 +1,23 @@
 [
  {
+  "version": "0.14.6",
+  "date": "2026-12-05",
+  "de": {
+   "title": "User-Ebenen: FADER BANK blättert durch die User-Bänke, Ebene wird gemerkt",
+   "items": [
+    "In einer User-Ebene blättert FADER BANK ◀/▶ jetzt durch die vier User-Bänke; CHANNEL ◀/▶ wählt wie bisher die Kanäle.",
+    "Die zuletzt gewählte Ebene (z. B. AUX oder User 2) wird gemerkt und beim nächsten Start wieder geladen."
+   ]
+  },
+  "en": {
+   "title": "User layers: FADER BANK pages through the user banks, layer is remembered",
+   "items": [
+    "In a user layer, FADER BANK ◀/▶ now pages through the four user banks; CHANNEL ◀/▶ selects channels as before.",
+    "The layer you used last (e.g. AUX or User 2) is remembered and loaded again at the next start."
+   ]
+  }
+ },
+ {
   "version": "0.14.5",
   "date": "2026-12-05",
   "de": {
