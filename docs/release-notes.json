@@ -1,5 +1,33 @@
 [
  {
+  "version": "0.14.5",
+  "date": "2026-12-05",
+  "de": {
+   "title": "Kanalfarben vom Pult, EQ Bell/Shelf, genauere Pegelanzeigen",
+   "items": [
+    "Kanalfarben: Am Pult gesetzte Farben erscheinen jetzt sofort auf dem X-Touch. Bisher kamen sie erst, nachdem jemand die Farbe in SQ MixPad bestätigt hatte.",
+    "Kanalnamen mit Umlauten (ä, ö, ü, ß) werden vollständig angezeigt und nicht mehr abgeschnitten; ebenso der Titel des USB-Sticks.",
+    "EQ: Bell/Shelf ist wieder da – LF-/HF-Frequenz gedrückt halten und drehen. LF schaltet auf Low Shelf, HF auf High Shelf; am Pult erscheint die Shelf-Kurve wirklich.",
+    "Pegelanzeigen von Aux, FX-Send und Matrix zeigen jetzt den Pegel nach dem Fader, wie das Pult. FX-Sends zeigen den Pegel in den Effekt.",
+    "Passt die Bus-Konfiguration des Pults nicht zusammen (mehr als 12 Gruppen + Aux), bleiben die Bus-Anzeigen aus, statt falsche Werte zu zeigen.",
+    "Pre/Post lässt sich jetzt auch für Sends auf FX-Sends umschalten.",
+    "Intern: Protokollwissen liegt nur noch in einem gemeinsamen Ordner, nicht mehr im Projekt."
+   ]
+  },
+  "en": {
+   "title": "Channel colours from the desk, EQ bell/shelf, more accurate meters",
+   "items": [
+    "Channel colours: colours set on the desk now appear on the X-Touch right away. Before, they only appeared after someone confirmed the colour in SQ MixPad.",
+    "Channel names with umlauts (ä, ö, ü, ß) are shown in full instead of being cut off; the same goes for the USB stick track title.",
+    "EQ: bell/shelf is back – hold the LF/HF frequency knob pushed and turn. LF switches to low shelf, HF to high shelf; the desk really shows the shelf curve.",
+    "Aux, FX send and matrix meters now show the level after the fader, like the desk. FX sends show the level into the effect.",
+    "If the desk's bus configuration does not add up (more than 12 groups + aux), the bus meters stay off instead of showing wrong values.",
+    "Pre/post can now also be switched for sends to FX sends.",
+    "Internal: protocol knowledge now lives only in one shared folder, no longer in the project."
+   ]
+  }
+ },
+ {
   "version": "0.14.4",
   "date": "2026-11-30",
   "de": {

@@ -1,4 +1,4 @@
-Surface Control for SQ 0.14.3 – Lizenzen der Fremdbestandteile / Third-party licenses
+Surface Control for SQ 0.14.5 – Lizenzen der Fremdbestandteile / Third-party licenses
 
 Diese App enthält die folgenden Open-Source-Bestandteile. Ihre Lizenzen verlangen,
 dass der Copyright- und Lizenzhinweis mitgeliefert wird; er steht vollständig unten.
