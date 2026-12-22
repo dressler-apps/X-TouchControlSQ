@@ -14,7 +14,7 @@ body:
     validations: { required: true }
   - type: input
     id: console
-    attributes: { label: "Pult und Firmware · Console and firmware", placeholder: "SQ-5, 1.6.4" }
+    attributes: { label: "Pult und Firmware · Console and firmware", placeholder: "SQ-5, 1.6.5" }
   - type: dropdown
     id: os_variant
     attributes: { label: "Installation", options: ["macOS", "Windows (Installer)", "Windows (portable)"] }
